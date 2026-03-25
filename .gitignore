@@ -1,0 +1,33 @@
+# TI Code Composer Studio build output
+Debug/
+Release/
+*.out
+*.map
+*.hex
+*.lst
+*.obj
+*.pp
+
+# CCS project settings (IDE-specific, not needed in repo)
+.cproject
+.project
+.settings/
+.launches/
+.xdchelp
+
+# CCS target config
+*.ccxml
+targetConfigs/
+
+# macOS
+.DS_Store
+__MACOSX/
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Temp / logs
+*.log
+*.bak
+*.tmp
